@@ -26,9 +26,9 @@ rohan = [[780, 85, 4.8]]
 risky = [[520,  0, 0.25]]
 tricky = [[100, 85, 4.8]] 
 taran = [[210,  0, 0.25]]
-tarishna = [[320, 85, 4.8]] 
+tarishna = [[320, 20, 2.3]] 
 karma = [[870,  100, 5.0]]
-karm = [[200,  34, 3.4]]
+karm = [[200,  4, 3.4]]
 
 print("Rohan Loan Status :", "Approved" if model.predict(rohan)[0] == 1 else "Rejected")
 print("Risky Loan Status :", "Approved" if model.predict(risky)[0] == 1 else "Rejected")
