@@ -10,7 +10,7 @@ X = [
     [3, 80, 12],  # Pass
     [2, 60, 15],  # Fail
     [6, 75, 28],  # Pass
-    [0, 55, 8],   # Fail
+    [0, 50, 8],   # Fail
     [3, 45, 26],  # Fail
     [2, 85, 19],  # Pass
 ]
@@ -23,7 +23,7 @@ model.fit(X, y)
 
 # 3. Predict for new students
 aryan = [[4, 82, 20]]
-kabir = [[5, 42, 27]]
+kabir = [[5, 68, 27]]
 meera = [[1, 88, 18]]
 
 print("Aryan Result Status :", "Pass" if model.predict(aryan)[0] == 1 else "Fail")
